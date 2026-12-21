@@ -1,0 +1,19 @@
+[project]
+name = "churn-api"
+version = "1.0.0"
+description = "API do case de churn"
+requires-python = ">=3.12"
+dependencies = ["fastapi>=0.115", "pandas>=3.0"]
+
+[dependency-groups]
+# Só para treinar e testar no computador; não vão para o servidor
+treino = ["scikit-learn>=1.9,<1.10"]
+dev = ["fastapi[standard]", "pytest", "httpx"]
+
+[tool.fastapi]
+entrypoint = "main:app"
+
+[tool.uv]
+package = false
+# O servidor instala só as dependências principais
+default-groups = []

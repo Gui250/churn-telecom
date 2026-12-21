@@ -1,0 +1,877 @@
+{
+ "qualidade": {
+  "clientes": 7043,
+  "colunas": 21,
+  "nulos_tratados": 11,
+  "ids_repetidos": 0,
+  "perfis_identicos": 22,
+  "outliers": 0
+ },
+ "relacoes": [
+  {
+   "variavel": "Contract",
+   "publico": "todos",
+   "clientes": 7043,
+   "medida": "V de Cramér",
+   "forca": 0.41
+  },
+  {
+   "variavel": "tenure",
+   "publico": "todos",
+   "clientes": 7043,
+   "medida": "eta",
+   "forca": 0.352
+  },
+  {
+   "variavel": "InternetService",
+   "publico": "todos",
+   "clientes": 7043,
+   "medida": "V de Cramér",
+   "forca": 0.322
+  },
+  {
+   "variavel": "PaymentMethod",
+   "publico": "todos",
+   "clientes": 7043,
+   "medida": "V de Cramér",
+   "forca": 0.303
+  },
+  {
+   "variavel": "OnlineSecurity",
+   "publico": "com internet",
+   "clientes": 5517,
+   "medida": "V de Cramér",
+   "forca": 0.281
+  },
+  {
+   "variavel": "TechSupport",
+   "publico": "com internet",
+   "clientes": 5517,
+   "medida": "V de Cramér",
+   "forca": 0.274
+  },
+  {
+   "variavel": "TotalCharges",
+   "publico": "todos",
+   "clientes": 7043,
+   "medida": "eta",
+   "forca": 0.198
+  },
+  {
+   "variavel": "OnlineBackup",
+   "publico": "com internet",
+   "clientes": 5517,
+   "medida": "V de Cramér",
+   "forca": 0.196
+  },
+  {
+   "variavel": "MonthlyCharges",
+   "publico": "todos",
+   "clientes": 7043,
+   "medida": "eta",
+   "forca": 0.193
+  },
+  {
+   "variavel": "PaperlessBilling",
+   "publico": "todos",
+   "clientes": 7043,
+   "medida": "V de Cramér",
+   "forca": 0.192
+  },
+  {
+   "variavel": "DeviceProtection",
+   "publico": "com internet",
+   "clientes": 5517,
+   "medida": "V de Cramér",
+   "forca": 0.177
+  },
+  {
+   "variavel": "Dependents",
+   "publico": "todos",
+   "clientes": 7043,
+   "medida": "V de Cramér",
+   "forca": 0.164
+  },
+  {
+   "variavel": "SeniorCitizen",
+   "publico": "todos",
+   "clientes": 7043,
+   "medida": "V de Cramér",
+   "forca": 0.151
+  },
+  {
+   "variavel": "Partner",
+   "publico": "todos",
+   "clientes": 7043,
+   "medida": "V de Cramér",
+   "forca": 0.15
+  },
+  {
+   "variavel": "MultipleLines",
+   "publico": "com telefone",
+   "clientes": 6361,
+   "medida": "V de Cramér",
+   "forca": 0.04
+  },
+  {
+   "variavel": "StreamingMovies",
+   "publico": "com internet",
+   "clientes": 5517,
+   "medida": "V de Cramér",
+   "forca": 0.04
+  },
+  {
+   "variavel": "StreamingTV",
+   "publico": "com internet",
+   "clientes": 5517,
+   "medida": "V de Cramér",
+   "forca": 0.037
+  },
+  {
+   "variavel": "PhoneService",
+   "publico": "todos",
+   "clientes": 7043,
+   "medida": "V de Cramér",
+   "forca": 0.012
+  },
+  {
+   "variavel": "gender",
+   "publico": "todos",
+   "clientes": 7043,
+   "medida": "V de Cramér",
+   "forca": 0.009
+  }
+ ],
+ "modelo": {
+  "comparacao": [
+   {
+    "modelo": "Sem modelo (piso)",
+    "auc": 0.5,
+    "auc_desvio": 0.0,
+    "ap": 0.265
+   },
+   {
+    "modelo": "Regressão logística",
+    "auc": 0.845,
+    "auc_desvio": 0.012,
+    "ap": 0.659
+   },
+   {
+    "modelo": "Random forest",
+    "auc": 0.848,
+    "auc_desvio": 0.011,
+    "ap": 0.659
+   },
+   {
+    "modelo": "Gradient boosting",
+    "auc": 0.85,
+    "auc_desvio": 0.012,
+    "ap": 0.668
+   }
+  ],
+  "escolhido": "Regressão logística",
+  "corte": 0.33,
+  "teste": {
+   "clientes": 1409,
+   "cancelaram": 374,
+   "auc": 0.839,
+   "auc_min": 0.816,
+   "auc_max": 0.86,
+   "ap": 0.63,
+   "brier": 0.139
+  },
+  "regra_simples": {
+   "marcados": 773,
+   "acertos": 329,
+   "acertos_modelo": 340
+  },
+  "por_corte": [
+   {
+    "corte": 0.05,
+    "marcados": 1035,
+    "acertos": 367
+   },
+   {
+    "corte": 0.06,
+    "marcados": 997,
+    "acertos": 365
+   },
+   {
+    "corte": 0.07,
+    "marcados": 966,
+    "acertos": 363
+   },
+   {
+    "corte": 0.08,
+    "marcados": 932,
+    "acertos": 360
+   },
+   {
+    "corte": 0.09,
+    "marcados": 899,
+    "acertos": 357
+   },
+   {
+    "corte": 0.1,
+    "marcados": 878,
+    "acertos": 354
+   },
+   {
+    "corte": 0.11,
+    "marcados": 858,
+    "acertos": 352
+   },
+   {
+    "corte": 0.12,
+    "marcados": 835,
+    "acertos": 350
+   },
+   {
+    "corte": 0.13,
+    "marcados": 807,
+    "acertos": 347
+   },
+   {
+    "corte": 0.14,
+    "marcados": 787,
+    "acertos": 343
+   },
+   {
+    "corte": 0.15,
+    "marcados": 775,
+    "acertos": 340
+   },
+   {
+    "corte": 0.16,
+    "marcados": 757,
+    "acertos": 338
+   },
+   {
+    "corte": 0.17,
+    "marcados": 735,
+    "acertos": 333
+   },
+   {
+    "corte": 0.18,
+    "marcados": 708,
+    "acertos": 326
+   },
+   {
+    "corte": 0.19,
+    "marcados": 696,
+    "acertos": 323
+   },
+   {
+    "corte": 0.2,
+    "marcados": 680,
+    "acertos": 320
+   },
+   {
+    "corte": 0.21,
+    "marcados": 665,
+    "acertos": 315
+   },
+   {
+    "corte": 0.22,
+    "marcados": 645,
+    "acertos": 309
+   },
+   {
+    "corte": 0.23,
+    "marcados": 627,
+    "acertos": 306
+   },
+   {
+    "corte": 0.24,
+    "marcados": 608,
+    "acertos": 302
+   },
+   {
+    "corte": 0.25,
+    "marcados": 594,
+    "acertos": 294
+   },
+   {
+    "corte": 0.26,
+    "marcados": 577,
+    "acertos": 292
+   },
+   {
+    "corte": 0.27,
+    "marcados": 566,
+    "acertos": 290
+   },
+   {
+    "corte": 0.28,
+    "marcados": 553,
+    "acertos": 286
+   },
+   {
+    "corte": 0.29,
+    "marcados": 543,
+    "acertos": 282
+   },
+   {
+    "corte": 0.3,
+    "marcados": 530,
+    "acertos": 277
+   },
+   {
+    "corte": 0.31,
+    "marcados": 522,
+    "acertos": 276
+   },
+   {
+    "corte": 0.32,
+    "marcados": 510,
+    "acertos": 271
+   },
+   {
+    "corte": 0.33,
+    "marcados": 497,
+    "acertos": 267
+   },
+   {
+    "corte": 0.34,
+    "marcados": 490,
+    "acertos": 266
+   },
+   {
+    "corte": 0.35,
+    "marcados": 484,
+    "acertos": 263
+   },
+   {
+    "corte": 0.36,
+    "marcados": 469,
+    "acertos": 258
+   },
+   {
+    "corte": 0.37,
+    "marcados": 463,
+    "acertos": 256
+   },
+   {
+    "corte": 0.38,
+    "marcados": 455,
+    "acertos": 253
+   },
+   {
+    "corte": 0.39,
+    "marcados": 448,
+    "acertos": 252
+   },
+   {
+    "corte": 0.4,
+    "marcados": 436,
+    "acertos": 247
+   },
+   {
+    "corte": 0.41,
+    "marcados": 425,
+    "acertos": 243
+   },
+   {
+    "corte": 0.42,
+    "marcados": 412,
+    "acertos": 237
+   },
+   {
+    "corte": 0.43,
+    "marcados": 393,
+    "acertos": 234
+   },
+   {
+    "corte": 0.44,
+    "marcados": 383,
+    "acertos": 232
+   },
+   {
+    "corte": 0.45,
+    "marcados": 371,
+    "acertos": 228
+   },
+   {
+    "corte": 0.46,
+    "marcados": 362,
+    "acertos": 224
+   },
+   {
+    "corte": 0.47,
+    "marcados": 353,
+    "acertos": 220
+   },
+   {
+    "corte": 0.48,
+    "marcados": 345,
+    "acertos": 217
+   },
+   {
+    "corte": 0.49,
+    "marcados": 335,
+    "acertos": 212
+   },
+   {
+    "corte": 0.5,
+    "marcados": 323,
+    "acertos": 205
+   },
+   {
+    "corte": 0.51,
+    "marcados": 306,
+    "acertos": 198
+   },
+   {
+    "corte": 0.52,
+    "marcados": 285,
+    "acertos": 188
+   },
+   {
+    "corte": 0.53,
+    "marcados": 277,
+    "acertos": 182
+   },
+   {
+    "corte": 0.54,
+    "marcados": 266,
+    "acertos": 178
+   },
+   {
+    "corte": 0.55,
+    "marcados": 253,
+    "acertos": 172
+   },
+   {
+    "corte": 0.56,
+    "marcados": 248,
+    "acertos": 170
+   },
+   {
+    "corte": 0.57,
+    "marcados": 239,
+    "acertos": 166
+   },
+   {
+    "corte": 0.58,
+    "marcados": 232,
+    "acertos": 161
+   },
+   {
+    "corte": 0.59,
+    "marcados": 221,
+    "acertos": 155
+   },
+   {
+    "corte": 0.6,
+    "marcados": 213,
+    "acertos": 151
+   },
+   {
+    "corte": 0.61,
+    "marcados": 202,
+    "acertos": 146
+   },
+   {
+    "corte": 0.62,
+    "marcados": 190,
+    "acertos": 136
+   },
+   {
+    "corte": 0.63,
+    "marcados": 178,
+    "acertos": 130
+   },
+   {
+    "corte": 0.64,
+    "marcados": 162,
+    "acertos": 119
+   },
+   {
+    "corte": 0.65,
+    "marcados": 157,
+    "acertos": 115
+   },
+   {
+    "corte": 0.66,
+    "marcados": 146,
+    "acertos": 107
+   },
+   {
+    "corte": 0.67,
+    "marcados": 132,
+    "acertos": 98
+   },
+   {
+    "corte": 0.68,
+    "marcados": 119,
+    "acertos": 86
+   },
+   {
+    "corte": 0.69,
+    "marcados": 109,
+    "acertos": 79
+   },
+   {
+    "corte": 0.7,
+    "marcados": 94,
+    "acertos": 68
+   },
+   {
+    "corte": 0.71,
+    "marcados": 84,
+    "acertos": 61
+   },
+   {
+    "corte": 0.72,
+    "marcados": 74,
+    "acertos": 56
+   },
+   {
+    "corte": 0.73,
+    "marcados": 68,
+    "acertos": 52
+   },
+   {
+    "corte": 0.74,
+    "marcados": 60,
+    "acertos": 47
+   },
+   {
+    "corte": 0.75,
+    "marcados": 48,
+    "acertos": 37
+   },
+   {
+    "corte": 0.76,
+    "marcados": 35,
+    "acertos": 26
+   },
+   {
+    "corte": 0.77,
+    "marcados": 32,
+    "acertos": 24
+   },
+   {
+    "corte": 0.78,
+    "marcados": 28,
+    "acertos": 20
+   },
+   {
+    "corte": 0.79,
+    "marcados": 23,
+    "acertos": 17
+   },
+   {
+    "corte": 0.8,
+    "marcados": 19,
+    "acertos": 14
+   },
+   {
+    "corte": 0.81,
+    "marcados": 13,
+    "acertos": 10
+   },
+   {
+    "corte": 0.82,
+    "marcados": 10,
+    "acertos": 8
+   },
+   {
+    "corte": 0.83,
+    "marcados": 7,
+    "acertos": 7
+   },
+   {
+    "corte": 0.84,
+    "marcados": 6,
+    "acertos": 6
+   },
+   {
+    "corte": 0.85,
+    "marcados": 1,
+    "acertos": 1
+   },
+   {
+    "corte": 0.86,
+    "marcados": 1,
+    "acertos": 1
+   },
+   {
+    "corte": 0.87,
+    "marcados": 0,
+    "acertos": 0
+   },
+   {
+    "corte": 0.88,
+    "marcados": 0,
+    "acertos": 0
+   },
+   {
+    "corte": 0.89,
+    "marcados": 0,
+    "acertos": 0
+   },
+   {
+    "corte": 0.9,
+    "marcados": 0,
+    "acertos": 0
+   },
+   {
+    "corte": 0.91,
+    "marcados": 0,
+    "acertos": 0
+   },
+   {
+    "corte": 0.92,
+    "marcados": 0,
+    "acertos": 0
+   },
+   {
+    "corte": 0.93,
+    "marcados": 0,
+    "acertos": 0
+   },
+   {
+    "corte": 0.94,
+    "marcados": 0,
+    "acertos": 0
+   },
+   {
+    "corte": 0.95,
+    "marcados": 0,
+    "acertos": 0
+   }
+  ],
+  "decimos": [
+   {
+    "decimo": 1,
+    "previsto": 73.3,
+    "real": 73.0
+   },
+   {
+    "decimo": 2,
+    "previsto": 59.6,
+    "real": 58.9
+   },
+   {
+    "decimo": 3,
+    "previsto": 46.9,
+    "real": 39.0
+   },
+   {
+    "decimo": 4,
+    "previsto": 33.9,
+    "real": 34.8
+   },
+   {
+    "decimo": 5,
+    "previsto": 22.6,
+    "real": 25.5
+   },
+   {
+    "decimo": 6,
+    "previsto": 14.8,
+    "real": 17.7
+   },
+   {
+    "decimo": 7,
+    "previsto": 8.7,
+    "real": 9.2
+   },
+   {
+    "decimo": 8,
+    "previsto": 4.6,
+    "real": 5.0
+   },
+   {
+    "decimo": 9,
+    "previsto": 2.3,
+    "real": 0.7
+   },
+   {
+    "decimo": 10,
+    "previsto": 0.9,
+    "real": 1.4
+   }
+  ],
+  "efeitos": [
+   {
+    "variavel": "InternetService_Fiber optic",
+    "razao": 2.49,
+    "minimo": 2.11,
+    "maximo": 3.04
+   },
+   {
+    "variavel": "PaperlessBilling_Yes",
+    "razao": 1.45,
+    "minimo": 1.25,
+    "maximo": 1.67
+   },
+   {
+    "variavel": "MultipleLines_Yes",
+    "razao": 1.38,
+    "minimo": 1.18,
+    "maximo": 1.64
+   },
+   {
+    "variavel": "StreamingTV_Yes",
+    "razao": 1.32,
+    "minimo": 1.11,
+    "maximo": 1.55
+   },
+   {
+    "variavel": "StreamingMovies_Yes",
+    "razao": 1.32,
+    "minimo": 1.08,
+    "maximo": 1.56
+   },
+   {
+    "variavel": "PaymentMethod_Electronic check",
+    "razao": 1.32,
+    "minimo": 1.07,
+    "maximo": 1.6
+   },
+   {
+    "variavel": "SeniorCitizen",
+    "razao": 1.16,
+    "minimo": 0.97,
+    "maximo": 1.37
+   },
+   {
+    "variavel": "gender_Male",
+    "razao": 1.02,
+    "minimo": 0.88,
+    "maximo": 1.17
+   },
+   {
+    "variavel": "Partner_Yes",
+    "razao": 1.02,
+    "minimo": 0.88,
+    "maximo": 1.19
+   },
+   {
+    "variavel": "DeviceProtection_Yes",
+    "razao": 1.0,
+    "minimo": 0.84,
+    "maximo": 1.19
+   },
+   {
+    "variavel": "PaymentMethod_Bank transfer (automatic)",
+    "razao": 0.9,
+    "minimo": 0.72,
+    "maximo": 1.07
+   },
+   {
+    "variavel": "OnlineBackup_Yes",
+    "razao": 0.88,
+    "minimo": 0.74,
+    "maximo": 1.02
+   },
+   {
+    "variavel": "PaymentMethod_Credit card (automatic)",
+    "razao": 0.87,
+    "minimo": 0.68,
+    "maximo": 1.06
+   },
+   {
+    "variavel": "Dependents_Yes",
+    "razao": 0.79,
+    "minimo": 0.64,
+    "maximo": 0.95
+   },
+   {
+    "variavel": "TechSupport_Yes",
+    "razao": 0.71,
+    "minimo": 0.58,
+    "maximo": 0.84
+   },
+   {
+    "variavel": "OnlineSecurity_Yes",
+    "razao": 0.68,
+    "minimo": 0.55,
+    "maximo": 0.81
+   },
+   {
+    "variavel": "tenure",
+    "razao": 0.68,
+    "minimo": 0.64,
+    "maximo": 0.71
+   },
+   {
+    "variavel": "PhoneService_Yes",
+    "razao": 0.63,
+    "minimo": 0.47,
+    "maximo": 0.8
+   },
+   {
+    "variavel": "Contract_One year",
+    "razao": 0.5,
+    "minimo": 0.41,
+    "maximo": 0.61
+   },
+   {
+    "variavel": "InternetService_No",
+    "razao": 0.44,
+    "minimo": 0.32,
+    "maximo": 0.6
+   },
+   {
+    "variavel": "Contract_Two year",
+    "razao": 0.27,
+    "minimo": 0.2,
+    "maximo": 0.36
+   }
+  ],
+  "pesos": {
+   "intercepto": -1.307584753778801,
+   "coeficientes": {
+    "tenure": -0.8027593493410271,
+    "Partner_Yes": 0.019802330582739926,
+    "Dependents_Yes": -0.2344560229880081,
+    "PhoneService_Yes": -0.4595783447131562,
+    "MultipleLines_Yes": 0.3238892661427175,
+    "OnlineSecurity_Yes": -0.39139434044865967,
+    "OnlineBackup_Yes": -0.12942714126049323,
+    "DeviceProtection_Yes": -0.0011877777688920137,
+    "TechSupport_Yes": -0.33956862978578484,
+    "StreamingTV_Yes": 0.2807365410148137,
+    "StreamingMovies_Yes": 0.2796152577537326,
+    "PaperlessBilling_Yes": 0.3689469515334572,
+    "gender_Male": 0.02291202987619489,
+    "Contract_One year": -0.6935849702685478,
+    "Contract_Two year": -1.32396861095156,
+    "InternetService_Fiber optic": 0.9133908364676836,
+    "InternetService_No": -0.8309606866702403,
+    "PaymentMethod_Bank transfer (automatic)": -0.10854474220229705,
+    "PaymentMethod_Credit card (automatic)": -0.14208470029016126,
+    "PaymentMethod_Electronic check": 0.27881786222484817,
+    "SeniorCitizen": 0.14427873531246863
+   },
+   "medias": {
+    "tenure": -8.315834511746824e-17,
+    "Partner_Yes": 0.48438054668086616,
+    "Dependents_Yes": 0.29801206957756476,
+    "PhoneService_Yes": 0.9007809726659567,
+    "MultipleLines_Yes": 0.42421015264465745,
+    "OnlineSecurity_Yes": 0.2880724174653887,
+    "OnlineBackup_Yes": 0.3510827121050763,
+    "DeviceProtection_Yes": 0.3457578984735534,
+    "TechSupport_Yes": 0.2926872559460419,
+    "StreamingTV_Yes": 0.38942137025204115,
+    "StreamingMovies_Yes": 0.39101881434149804,
+    "PaperlessBilling_Yes": 0.5912318068867589,
+    "gender_Male": 0.5028399006034788,
+    "Contract_One year": 0.20820021299254526,
+    "Contract_Two year": 0.24121405750798722,
+    "InternetService_Fiber optic": 0.44071707490237844,
+    "InternetService_No": 0.2154774582889599,
+    "PaymentMethod_Bank transfer (automatic)": 0.2208022719204828,
+    "PaymentMethod_Credit card (automatic)": 0.21529996450124245,
+    "PaymentMethod_Electronic check": 0.33564075257365994,
+    "SeniorCitizen": 0.16329428470003549
+   },
+   "tenure_media": 32.48509052183174,
+   "tenure_desvio": 24.56656301538815
+  }
+ }
+}

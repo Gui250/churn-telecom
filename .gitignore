@@ -1,0 +1,15 @@
+# Ferramentas locais
+.claude/
+skills-lock.json
+
+# Rascunho do post
+output/post-linkedin.md
+
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.tsbuildinfo
+.env*
+
+# Cópias da base do Kaggle: os direitos são dos autores
+*.csv
